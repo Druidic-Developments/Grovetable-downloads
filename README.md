@@ -4,7 +4,7 @@ Run your whole tabletop game from one app: your own books and homebrew, fights, 
 
 ## Get it
 
-**[Download Grovetable for Windows](https://raw.githubusercontent.com/Druidic-Developments/grovetable-downloads/download-0.102.1/Grovetable.Setup.exe)** (Windows 10 or 11, 64-bit)
+**[Download Grovetable for Windows](https://raw.githubusercontent.com/Druidic-Developments/grovetable-downloads/download-0.102.2/Grovetable.Setup.exe)** (Windows 10 or 11, 64-bit)
 
 1. Open the file you downloaded.
 2. Windows may say **Windows protected your PC**, because the installer isn't signed yet. Press **More info**, then **Run anyway**.

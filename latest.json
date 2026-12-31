@@ -1,9 +1,11 @@
 {
-  "version": "0.102.1",
+  "version": "0.102.2",
   "notes": [
-    "See what's new takes you straight to the update"
+    "Turn your phone sideways, and the map fills the screen",
+    "The map fits itself again when you turn your phone or resize the window",
+    "The other player pages have more room on a phone held sideways"
   ],
-  "url": "https://raw.githubusercontent.com/Druidic-Developments/grovetable-downloads/download-0.102.1/Grovetable.Setup.exe",
-  "size": 41087695,
-  "sha256": "b8da7da4faa6d88d7a51aef9066d3dce1ba47471159e358f286fe9b4a33964f9"
+  "url": "https://raw.githubusercontent.com/Druidic-Developments/grovetable-downloads/download-0.102.2/Grovetable.Setup.exe",
+  "size": 41073900,
+  "sha256": "71c6e24d8a7832164ee0e9e0994fa9e89aff109e4a95d1043fe9ce6ec4144c11"
 }
